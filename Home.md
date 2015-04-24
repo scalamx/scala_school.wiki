@@ -11,6 +11,6 @@ Ejemplo: 'Corre los ejemplos en la terminal'.
 
 Glosario de traducciones:
 
-* Case classes - clases Case (ej. Scala da soporte a la noción de clases caso (en inglés case classes, desde ahora clases Case).
-* Pattern matching - coincidencia de patrones
+* Case classes - _**clases Case**_ (ej. Scala da soporte a la noción de clases caso (en inglés case classes, desde ahora clases Case).
+* Pattern matching - _**coincidencia de patrones**_
 
