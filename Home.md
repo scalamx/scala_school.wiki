@@ -13,5 +13,5 @@ Glosario de traducciones:
 
 * Case classes - _**clases Case**_ (ej. Scala da soporte a la noción de clases caso (en inglés case classes, desde ahora clases Case).
 * Pattern matching - _**coincidencia de patrones**_
-* latch - seguro tipo latch (en discusión) [ver](http://www.dba-oracle.com/t_lru_latches.htm).
+* latch - seguro tipo latch (en discusión) [ver este link](http://www.dba-oracle.com/t_lru_latches.htm).
 
